@@ -43,3 +43,19 @@ Google Ads yoqilsa: yuqoridagilarni "frazali moslik" (phrase match) bilan qo'yin
 ## 5. Kalit so'z yoki matnni o'zgartirish
 
 `src/seo.mjs` ni oching, `title`, `desc`, `kw`, `text` ni tahrirlang, keyin `node src/build.mjs` ni ishga tushiring va papkani serverga yuklang. Title 60 belgigacha, description 160 belgigacha bo'lsin, aks holda Google uni kesib tashlaydi.
+
+
+## GEO (sun'iy intellekt qidiruvi uchun)
+
+GEO: ChatGPT, Claude, Perplexity, Gemini, Yandex Alisa kabi tizimlar savolga javob berganda MAAN'ni topishi va to'g'ri aytishi uchun qilingan ishlar. Hammasi `node src/build.mjs` bilan avtomatik yaratiladi.
+
+| Nima | Qayerda | Nega kerak |
+|---|---|---|
+| `robots.txt` da AI botlarga (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Yandex va boshqalar) ochiq ruxsat | `src/build.mjs` | Bot sayt ichiga kira olmasa, uni javobda ham ko'rsatmaydi |
+| `llms.txt`: kompaniya, xizmatlar, aloqa va manzil qisqa, aniq matnda (UZ va RU) | `/llms.txt` | AI uchun "vizitka" |
+| `llms-full.txt`: xizmat turlari, tavsiflar va barcha savol-javoblar bilan to'liq variant | `/llms-full.txt` | AI to'liq javob topishi uchun |
+| Har sahifada `llms.txt` ga havola | `<head>` | Botlar faylni topadi |
+| `LocalBusiness` ichida `contactPoint`, tillar, manzil, koordinata, ijtimoiy tarmoqlar (`sameAs`) | `src/build.mjs` | Kompaniya bir butun "obyekt" sifatida tanilishi |
+| FAQ savol-javoblari ko'rinadigan matn va `FAQPage` schema sifatida | bosh sahifa | AI aynan shu savol-javoblarni iqtibos qiladi |
+
+Saytdan tashqarida qilinadigan ishlar (AI manbalarni shu yerdan oladi): Google Business Profile, Yandex Biznes (Yandex Spravochnik), 2GIS kartochkasi, mijozlar sharhlari. Ma'lumot (nom, manzil, telefon) hamma joyda bir xil bo'lsin.

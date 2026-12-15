@@ -1,0 +1,59 @@
+# MAAN
+
+> MAAN: Toshkentdagi reklama ishlab chiqarish kompaniyasi. Hajmli harflar, yorug‘lik qutilari, keng formatli bosma, ko‘rgazma va axborot stendlari, tablichkalar, stelalar, brend mahsulotlari va POSM materiallarini dizayndan o‘rnatishgacha o‘zimiz ishlab chiqaramiz. O‘lchash va yetkazib berish bepul, mahsulotga 1 yil kafolat, shartnoma asosida ishlaymiz.
+
+## O‘zbekcha
+
+MAAN: Toshkentdagi reklama ishlab chiqarish kompaniyasi. Hajmli harflar, yorug‘lik qutilari, keng formatli bosma, ko‘rgazma va axborot stendlari, tablichkalar, stelalar, brend mahsulotlari va POSM materiallarini dizayndan o‘rnatishgacha o‘zimiz ishlab chiqaramiz. O‘lchash va yetkazib berish bepul, mahsulotga 1 yil kafolat, shartnoma asosida ishlaymiz.
+
+### Xizmatlar
+- [Hajmli harflar](https://maan.uz/services/letters/): Fasad, kirish guruhi va interyer uchun akril, metall va 3D harflar.
+- [Yorug‘lik qutilari](https://maan.uz/services/lightboxes/): Do‘kon, bank va ofis uchun bir va ikki tomonlama yorug‘lik qutilari.
+- [Keng formatli bosma](https://maan.uz/services/big-print/): Banner, plyonka, vitrina va katta o‘lchamli plakatlar bosmasi.
+- [Ko‘rgazma stendlari](https://maan.uz/services/ex-stands/): Ko‘rgazma va taqdimotlar uchun modulli va individual stendlar.
+- [Axborot stendlari](https://maan.uz/services/info-stands/): Bank, klinika, maktab va idoralar uchun devor va pol stendlari.
+- [Lavhalar](https://maan.uz/services/tablets/): Ofis, eshik va fasad lavhalari: metall, akril, lazerda o‘yilgan.
+- [Stelalar va pilonlar](https://maan.uz/services/racks-and-pylons/): Yo‘l bo‘yi va savdo markazlari oldidagi baland reklama konstruksiyalari.
+- [Brend mahsulotlari](https://maan.uz/services/production-services/): Logotip tushirilgan sovg‘a va ish mahsulotlari: krujka, ruchka, sumka, futbolka.
+- [POSM materiallari](https://maan.uz/services/posm/): Savdo nuqtasi uchun displey, stoyka va yorliqlar.
+
+### Aloqa
+- Telefon: +998 55 500 01 07 (+998555000107)
+- Manzil: Toshkent, Foziltepa ko‘chasi, 9
+- Xarita: https://yandex.uz/maps/10335/tashkent/house/foziltepa_ko_chasi_9/YkAYdwBiS00OQFprfX54dXljYw==/?ll=69.172289%2C41.294507&z=17
+- Telegram: https://t.me/manager_maan28 | https://t.me/maan_reklama
+- Instagram: https://www.instagram.com/maan_reklama/
+- Facebook: https://www.facebook.com/maangroup.uz/
+- Tillar: o‘zbek, rus
+- Hudud: Toshkent
+- Sayt: https://maan.uz/
+
+## На русском
+
+MAAN: рекламное производство в Ташкенте. Объёмные буквы, световые короба, широкоформатная печать, выставочные и информационные стенды, таблички, стелы, брендированная продукция и POSM-материалы: от дизайна до монтажа, всё делаем сами. Замер и доставка бесплатно, гарантия на продукцию 1 год, работаем по договору.
+
+### Услуги
+- [Объёмные буквы](https://maan.uz/ru/services/letters/): Акриловые, металлические и 3D-буквы для фасада, входа и интерьера.
+- [Световые короба](https://maan.uz/ru/services/lightboxes/): Одно- и двусторонние световые короба для магазинов, банков и офисов.
+- [Широкоформатная печать](https://maan.uz/ru/services/big-print/): Печать баннеров, плёнки, витрин и крупноформатных плакатов.
+- [Выставочные стенды](https://maan.uz/ru/services/ex-stands/): Модульные и индивидуальные стенды для выставок и презентаций.
+- [Информационные стенды](https://maan.uz/ru/services/info-stands/): Настенные и напольные стенды для банков, клиник, школ и учреждений.
+- [Таблички](https://maan.uz/ru/services/tablets/): Офисные, дверные и фасадные таблички: металл, акрил, лазерная гравировка.
+- [Стелы и пилоны](https://maan.uz/ru/services/racks-and-pylons/): Высокие рекламные конструкции вдоль дорог и у торговых центров.
+- [Фирменная продукция](https://maan.uz/ru/services/production-services/): Подарочная и рабочая продукция с логотипом: кружки, ручки, сумки, футболки.
+- [POSM-материалы](https://maan.uz/ru/services/posm/): Дисплеи, стойки и ценники для точек продаж.
+
+### Контакты
+- Телефон: +998 55 500 01 07 (+998555000107)
+- Адрес: Ташкент, улица Фозилтепа, 9
+- Карта: https://yandex.uz/maps/10335/tashkent/house/foziltepa_ko_chasi_9/YkAYdwBiS00OQFprfX54dXljYw==/?ll=69.172289%2C41.294507&z=17
+- Telegram: https://t.me/manager_maan28 | https://t.me/maan_reklama
+- Instagram: https://www.instagram.com/maan_reklama/
+- Facebook: https://www.facebook.com/maangroup.uz/
+- Языки: русский, узбекский
+- Регион: Ташкент
+- Сайт: https://maan.uz/ru/
+
+## Full
+- [llms-full.txt](https://maan.uz/llms-full.txt): to‘liq tavsif va savol-javoblar
+- [sitemap.xml](https://maan.uz/sitemap.xml)

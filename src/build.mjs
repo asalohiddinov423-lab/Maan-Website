@@ -106,6 +106,7 @@ ${kw ? `<meta name="keywords" content="${kw}">` : ''}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0e0e0d">
 <link rel="canonical" href="${url}">
+<link rel="alternate" type="text/plain" href="${site.domain}/llms.txt" title="LLMs">
 ${alternates(canonicalPath)}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="${t.locale}">
@@ -254,6 +255,8 @@ function homePage(l) {
     geo: { '@type': 'GeoCoordinates', latitude: site.lat, longitude: site.lon },
     hasMap: site.mapUrl,
     sameAs: [tgCh, ig, fb],
+    contactPoint: { '@type': 'ContactPoint', telephone: site.phone, contactType: 'sales', areaServed: 'UZ', availableLanguage: ['uz', 'ru'] },
+    availableLanguage: ['uz', 'ru'],
   };
 
   const site2 = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'MAAN', url: `${site.domain}${pre(l)}`, inLanguage: l, publisher: { '@id': `${site.domain}/#business` } };
@@ -490,7 +493,41 @@ ${LANGS.flatMap((l) => urls.map((tail) => {
 })).join('\n')}
 </urlset>
 `);
-write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.domain}/sitemap.xml\n`);
+// ---------- GEO: sun'iy intellekt qidiruvi (ChatGPT, Claude, Perplexity, Gemini, Yandex Alisa) uchun ----------
+// Bu botlarga ochiq ruxsat beramiz va sayt haqida qisqa, aniq ma'lumotni llms.txt da beramiz.
+const aiBots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'YandexBot', 'YandexAdditional', 'Bingbot', 'CCBot', 'Amazonbot', 'Bytespider', 'DuckAssistBot', 'meta-externalagent'];
+write('robots.txt', `User-agent: *\nAllow: /\n\n${aiBots.map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n')}\nSitemap: ${site.domain}/sitemap.xml\n`);
+
+const plain = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const aboutLine = {
+  uz: `MAAN: Toshkentdagi reklama ishlab chiqarish kompaniyasi. Hajmli harflar, yorug‘lik qutilari, keng formatli bosma, ko‘rgazma va axborot stendlari, tablichkalar, stelalar, brend mahsulotlari va POSM materiallarini dizayndan o‘rnatishgacha o‘zimiz ishlab chiqaramiz. O‘lchash va yetkazib berish bepul, mahsulotga 1 yil kafolat, shartnoma asosida ishlaymiz.`,
+  ru: `MAAN: рекламное производство в Ташкенте. Объёмные буквы, световые короба, широкоформатная печать, выставочные и информационные стенды, таблички, стелы, брендированная продукция и POSM-материалы: от дизайна до монтажа, всё делаем сами. Замер и доставка бесплатно, гарантия на продукцию 1 год, работаем по договору.`,
+};
+const labels = {
+  uz: { svc: 'Xizmatlar', contact: 'Aloqa', faq: 'Ko‘p so‘raladigan savollar', phone: 'Telefon', addr: 'Manzil', web: 'Sayt', tg: 'Telegram', lang: 'Tillar', map: 'Xarita', langs: 'o‘zbek, rus', area: 'Hudud', areaV: 'Toshkent' },
+  ru: { svc: 'Услуги', contact: 'Контакты', faq: 'Частые вопросы', phone: 'Телефон', addr: 'Адрес', web: 'Сайт', tg: 'Telegram', lang: 'Языки', map: 'Карта', langs: 'русский, узбекский', area: 'Регион', areaV: 'Ташкент' },
+};
+const llmsBlock = (l, full) => {
+  const L = labels[l], t = ui[l];
+  const out = [`## ${l === 'uz' ? 'O‘zbekcha' : 'На русском'}`, '', aboutLine[l], '', `### ${L.svc}`];
+  for (const s of services) {
+    const line = `- [${tr(s.name, l)}](${site.domain}${svcPath(l, s.slug)}): ${tr(s.lead, l)}`;
+    out.push(line);
+    if (full) {
+      const types = (s.types && s.types[l]) || [];
+      if (types.length) out.push(`  - ${types.join('; ')}`);
+      const sx = seo[s.slug] && seo[s.slug].text && seo[s.slug].text[l];
+      if (sx) out.push(`  - ${plain(sx)}`);
+    }
+  }
+  out.push('', `### ${L.contact}`, `- ${L.phone}: ${site.phoneDisplay} (${site.phone})`, `- ${L.addr}: ${tr(site.address, l)}`, `- ${L.map}: ${site.mapUrl}`,
+    `- ${L.tg}: https://t.me/${site.telegram} | ${tgCh}`, `- Instagram: ${ig}`, `- Facebook: ${fb}`, `- ${L.lang}: ${L.langs}`, `- ${L.area}: ${L.areaV}`, `- ${L.web}: ${site.domain}${pre(l)}`);
+  if (full && t.faq && t.faq.items) { out.push('', `### ${L.faq}`); for (const f of t.faq.items) out.push('', `**${plain(f[0])}**`, plain(f[1])); }
+  return out.join('\n');
+};
+const llmsHead = `# MAAN\n\n> ${aboutLine[DEFAULT]}\n\n`;
+write('llms.txt', `${llmsHead}${LANGS.map((l) => llmsBlock(l, false)).join('\n\n')}\n\n## Full\n- [llms-full.txt](${site.domain}/llms-full.txt): ${DEFAULT === 'uz' ? 'to‘liq tavsif va savol-javoblar' : 'полное описание и ответы на вопросы'}\n- [sitemap.xml](${site.domain}/sitemap.xml)\n`);
+write('llms-full.txt', `${llmsHead}${LANGS.map((l) => llmsBlock(l, true)).join('\n\n')}\n`);
 
 if (missingLogos.length) console.log(`Logo fayli yo'q (nom yozuvi chiqadi): ${[...new Set(missingLogos)].join(', ')}`);
 console.log(`Tayyor: ${LANGS.length * urls.length} sahifa (${LANGS.join(', ')}), yo‘naltirish sahifalari: ${redirects.length}, bajarilgan ishlar suratlari: ${worksCount()}`);
