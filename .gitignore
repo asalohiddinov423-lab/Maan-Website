@@ -1,0 +1,9 @@
+server/.env
+server/config.php
+.dev.vars
+
+video/
+_originals/
+reference-images/
+.claude/
+node_modules/

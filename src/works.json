@@ -1,0 +1,1274 @@
+[
+ {
+  "file": "letters-01.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank",
+  "t": "letters",
+  "s": "bank"
+ },
+ {
+  "file": "lit-01.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Yangi Hayot klinikasi",
+  "t": "lit",
+  "s": "med"
+ },
+ {
+  "file": "neon-01.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Bubble Tea",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-01.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "BTS",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-01.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank 36 yil",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-01.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Yoshlar ittifoqi",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-02.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Toshkent davlat yuridik universiteti",
+  "t": "letters",
+  "s": "edu"
+ },
+ {
+  "file": "lit-02.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "EMU klinikasi",
+  "t": "lit",
+  "s": "med"
+ },
+ {
+  "file": "neon-02.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Try to the world",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-02.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "NMZ Group",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-02.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-02.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "O‘zaeronavigatsiya",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-03.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Sadaf",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-03.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Pharm Dorixona",
+  "t": "lit",
+  "s": "med"
+ },
+ {
+  "file": "neon-03.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-03.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Biznes kouching",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-03.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SQB Family day",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-03.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Mahalla kutubxonasi",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-04.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Relasso",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-04.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Derma Center",
+  "t": "lit",
+  "s": "med"
+ },
+ {
+  "file": "neon-04.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Plov City",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-04.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "AllSolar",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-04.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank Zakovat",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-04.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Davlat ramzlari xonasi",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-05.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "DiLux Shop",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-05.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Buxgalter o‘quv kurslari",
+  "t": "lit",
+  "s": "edu"
+ },
+ {
+  "file": "neon-05.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Papa Johns",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-05.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "AllSolar",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-05.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "MKBank",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-05.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Prokuratura",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-06.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Grandiose Jewelery",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-06.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Nordic International University",
+  "t": "lit",
+  "s": "edu"
+ },
+ {
+  "file": "neon-06.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Uzbekcha restaurant",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-06.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Uzbekistan Airways",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-06.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank · Shaxmat kubogi",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-06.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Mahalla stelasi",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-07.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Oriental universiteti",
+  "t": "letters",
+  "s": "edu"
+ },
+ {
+  "file": "lit-07.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Odil School",
+  "t": "lit",
+  "s": "edu"
+ },
+ {
+  "file": "neon-07.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Hand Phone",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-07.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "TMK",
+  "t": "print",
+  "s": "biz"
+ },
+ {
+  "file": "events-07.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Eng yaxshi o‘qituvchi tanlovi",
+  "t": "events",
+  "s": "edu"
+ },
+ {
+  "file": "interior-07.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Nordic University",
+  "t": "interior",
+  "s": "edu"
+ },
+ {
+  "file": "letters-08.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Jetour",
+  "t": "letters",
+  "s": "auto"
+ },
+ {
+  "file": "lit-08.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Goooood Chicken",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "neon-08.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Lianali",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-08.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Mountain Coffee",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-08.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Study in Azerbaijan",
+  "t": "events",
+  "s": "edu"
+ },
+ {
+  "file": "interior-08.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Toshkent davlat iqtisodiyot universiteti",
+  "t": "interior",
+  "s": "edu"
+ },
+ {
+  "file": "letters-09.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Dongfeng",
+  "t": "letters",
+  "s": "auto"
+ },
+ {
+  "file": "lit-09.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Suqand",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "neon-09.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Amore Diamond",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-09.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turon",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-09.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "ICHO 2026",
+  "t": "events",
+  "s": "edu"
+ },
+ {
+  "file": "interior-09.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Universitet stendlari",
+  "t": "interior",
+  "s": "edu"
+ },
+ {
+  "file": "letters-10.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "DaoTea",
+  "t": "letters",
+  "s": "food"
+ },
+ {
+  "file": "lit-10.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Sushi Mei",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "neon-10.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Clouds",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-10.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Safia · Qanotchalar",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-10.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "ICHO 2026",
+  "t": "events",
+  "s": "edu"
+ },
+ {
+  "file": "interior-10.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Yuridik klinika",
+  "t": "interior",
+  "s": "edu"
+ },
+ {
+  "file": "letters-11.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Beeline",
+  "t": "letters",
+  "s": "biz"
+ },
+ {
+  "file": "lit-11.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Milly",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "neon-11.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Shams Electronics",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-11.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Pepperoni",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-11.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "ICHO 2026",
+  "t": "events",
+  "s": "edu"
+ },
+ {
+  "file": "interior-11.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "ICHO 2026",
+  "t": "interior",
+  "s": "edu"
+ },
+ {
+  "file": "letters-12.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Marina Eko Koreya klinikasi",
+  "t": "letters",
+  "s": "med"
+ },
+ {
+  "file": "lit-12.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Elmakon",
+  "t": "lit",
+  "s": "shop"
+ },
+ {
+  "file": "neon-12.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Megaton",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-12.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Safia",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-12.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "ICHO 2026",
+  "t": "events",
+  "s": "edu"
+ },
+ {
+  "file": "interior-12.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Stomatolog xonasi",
+  "t": "interior",
+  "s": "med"
+ },
+ {
+  "file": "letters-13.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Jonim Bolam klinikasi",
+  "t": "letters",
+  "s": "med"
+ },
+ {
+  "file": "lit-13.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Case Phone",
+  "t": "lit",
+  "s": "shop"
+ },
+ {
+  "file": "neon-13.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Dongfeng",
+  "t": "neon",
+  "s": "auto"
+ },
+ {
+  "file": "print-13.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Safia",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-13.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "O‘zbekiston Sog‘liqni saqlash vazirligi",
+  "t": "events",
+  "s": "med"
+ },
+ {
+  "file": "interior-13.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Umid Hospital",
+  "t": "interior",
+  "s": "med"
+ },
+ {
+  "file": "letters-14.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Miron Dental",
+  "t": "letters",
+  "s": "med"
+ },
+ {
+  "file": "lit-14.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Bestune",
+  "t": "lit",
+  "s": "auto"
+ },
+ {
+  "file": "neon-14.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Bestune",
+  "t": "neon",
+  "s": "auto"
+ },
+ {
+  "file": "print-14.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "European Medical University",
+  "t": "print",
+  "s": "med"
+ },
+ {
+  "file": "events-14.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Munosal",
+  "t": "events",
+  "s": "med"
+ },
+ {
+  "file": "interior-14.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Avitsenna",
+  "t": "interior",
+  "s": "med"
+ },
+ {
+  "file": "letters-15.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Infin Bank",
+  "t": "letters",
+  "s": "bank"
+ },
+ {
+  "file": "lit-15.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Tianyuan Auto",
+  "t": "lit",
+  "s": "auto"
+ },
+ {
+  "file": "neon-15.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank",
+  "t": "neon",
+  "s": "bank"
+ },
+ {
+  "file": "print-15.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Devor grafikasi",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-15.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Central & South Asia 2021",
+  "t": "events",
+  "s": "biz"
+ },
+ {
+  "file": "interior-15.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Avitsenna",
+  "t": "interior",
+  "s": "med"
+ },
+ {
+  "file": "letters-16.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Uzbekistan Airways",
+  "t": "letters",
+  "s": "biz"
+ },
+ {
+  "file": "lit-16.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SEG Tasco",
+  "t": "lit",
+  "s": "auto"
+ },
+ {
+  "file": "neon-16.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Jonim Bolam",
+  "t": "neon",
+  "s": "med"
+ },
+ {
+  "file": "print-16.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Uzinkass",
+  "t": "print",
+  "s": "bank"
+ },
+ {
+  "file": "events-16.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Ucell",
+  "t": "events",
+  "s": "biz"
+ },
+ {
+  "file": "interior-16.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Nestle · KitKat",
+  "t": "interior",
+  "s": "shop"
+ },
+ {
+  "file": "letters-17.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "General Construction",
+  "t": "letters",
+  "s": "biz"
+ },
+ {
+  "file": "lit-17.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SQB bankomat",
+  "t": "lit",
+  "s": "bank"
+ },
+ {
+  "file": "neon-17.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Vitaflow",
+  "t": "neon",
+  "s": "med"
+ },
+ {
+  "file": "print-17.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SQB",
+  "t": "print",
+  "s": "bank"
+ },
+ {
+  "file": "events-17.webp",
+  "w": 800,
+  "h": 600,
+  "cap": ".UZ 30 yil",
+  "t": "events",
+  "s": "biz"
+ },
+ {
+  "file": "interior-17.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Dongfeng",
+  "t": "interior",
+  "s": "auto"
+ },
+ {
+  "file": "letters-18.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Qorako‘l Ziyo",
+  "t": "letters",
+  "s": "edu"
+ },
+ {
+  "file": "lit-18.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Biznesni Rivojlantirish Banki",
+  "t": "lit",
+  "s": "bank"
+ },
+ {
+  "file": "neon-18.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Bog‘cha",
+  "t": "neon",
+  "s": "edu"
+ },
+ {
+  "file": "print-18.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SQB",
+  "t": "print",
+  "s": "bank"
+ },
+ {
+  "file": "events-18.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Uzbekistan Airways",
+  "t": "events",
+  "s": "biz"
+ },
+ {
+  "file": "interior-18.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turonbank",
+  "t": "interior",
+  "s": "bank"
+ },
+ {
+  "file": "letters-19.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Dr. Nodira",
+  "t": "letters",
+  "s": "med"
+ },
+ {
+  "file": "lit-19.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Davlat xizmatlari markazi",
+  "t": "lit",
+  "s": "gov"
+ },
+ {
+  "file": "neon-19.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Billiard Club",
+  "t": "neon",
+  "s": "biz"
+ },
+ {
+  "file": "print-19.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Eiffel Moto",
+  "t": "print",
+  "s": "auto"
+ },
+ {
+  "file": "events-19.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Chef Catering",
+  "t": "events",
+  "s": "food"
+ },
+ {
+  "file": "interior-19.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Ucell",
+  "t": "interior",
+  "s": "biz"
+ },
+ {
+  "file": "letters-20.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Yurt Lazzati",
+  "t": "letters",
+  "s": "food"
+ },
+ {
+  "file": "lit-20.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Turkish Airlines",
+  "t": "lit",
+  "s": "biz"
+ },
+ {
+  "file": "neon-20.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Ocean",
+  "t": "neon",
+  "s": ""
+ },
+ {
+  "file": "print-20.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Konstitutsiya kuni",
+  "t": "print",
+  "s": "gov"
+ },
+ {
+  "file": "events-20.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Buxoroi sharif",
+  "t": "events",
+  "s": "gov"
+ },
+ {
+  "file": "interior-20.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Bino komendanti",
+  "t": "interior",
+  "s": "biz"
+ },
+ {
+  "file": "letters-21.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Alfa Premium",
+  "t": "letters",
+  "s": "biz"
+ },
+ {
+  "file": "lit-21.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "WDF City",
+  "t": "lit",
+  "s": "biz"
+ },
+ {
+  "file": "neon-21.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Mi store",
+  "t": "neon",
+  "s": "shop"
+ },
+ {
+  "file": "print-21.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Tesco Mobile Accessories",
+  "t": "print",
+  "s": "shop"
+ },
+ {
+  "file": "events-21.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Yosh yo‘l harakati inspektorlari",
+  "t": "events",
+  "s": "gov"
+ },
+ {
+  "file": "interior-21.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Davlat gerbi",
+  "t": "interior",
+  "s": "gov"
+ },
+ {
+  "file": "letters-22.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Actual Detailing",
+  "t": "letters",
+  "s": "auto"
+ },
+ {
+  "file": "lit-22.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Avtomaktab",
+  "t": "lit",
+  "s": "auto"
+ },
+ {
+  "file": "neon-22.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Oqtepa Lavash",
+  "t": "neon",
+  "s": "food"
+ },
+ {
+  "file": "print-22.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Safia · avto brending",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-22.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Salomatlik yo‘lagi",
+  "t": "events",
+  "s": "med"
+ },
+ {
+  "file": "interior-22.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Goldcash.uz",
+  "t": "interior",
+  "s": "biz"
+ },
+ {
+  "file": "letters-23.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Colla Gen",
+  "t": "letters",
+  "s": "med"
+ },
+ {
+  "file": "lit-23.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Yo‘naltiruvchi ustun",
+  "t": "lit",
+  "s": "gov"
+ },
+ {
+  "file": "neon-23.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Buran Consulting",
+  "t": "neon",
+  "s": "biz"
+ },
+ {
+  "file": "print-23.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Cheese Boom",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-23.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SQB",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-23.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Mountain",
+  "t": "interior",
+  "s": "biz"
+ },
+ {
+  "file": "letters-24.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Rezomax",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-24.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "62-sonli maktabgacha ta’lim",
+  "t": "lit",
+  "s": "edu"
+ },
+ {
+  "file": "print-24.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Bepul yetkazib berish",
+  "t": "print",
+  "s": "food"
+ },
+ {
+  "file": "events-24.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "MKBank · 15 yil",
+  "t": "events",
+  "s": "bank"
+ },
+ {
+  "file": "interior-24.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Tarixiy devor grafikasi",
+  "t": "interior",
+  "s": "edu"
+ },
+ {
+  "file": "letters-25.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Sofi Style",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-25.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Lor Ismailov",
+  "t": "lit",
+  "s": "med"
+ },
+ {
+  "file": "print-25.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "SQB",
+  "t": "print",
+  "s": "bank"
+ },
+ {
+  "file": "letters-26.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Premium Posuda",
+  "t": "letters",
+  "s": "shop"
+ },
+ {
+  "file": "lit-26.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Ziyoda Brand",
+  "t": "lit",
+  "s": "shop"
+ },
+ {
+  "file": "letters-27.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Xalq Banki",
+  "t": "letters",
+  "s": "bank"
+ },
+ {
+  "file": "lit-27.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Zmart",
+  "t": "lit",
+  "s": "shop"
+ },
+ {
+  "file": "letters-28.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "BM Group",
+  "t": "letters",
+  "s": "biz"
+ },
+ {
+  "file": "lit-28.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Darxon market",
+  "t": "lit",
+  "s": "shop"
+ },
+ {
+  "file": "letters-29.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Marmaris Tour",
+  "t": "letters",
+  "s": "biz"
+ },
+ {
+  "file": "lit-29.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Tesco Mobile",
+  "t": "lit",
+  "s": "shop"
+ },
+ {
+  "file": "lit-30.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Osh Somsa Shashlik",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "lit-31.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Safia 24/7",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "lit-32.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Iris",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "lit-33.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Nafisa Sladosti",
+  "t": "lit",
+  "s": "food"
+ },
+ {
+  "file": "lit-34.webp",
+  "w": 800,
+  "h": 600,
+  "cap": "Opal Group",
+  "t": "lit",
+  "s": "biz"
+ }
+]

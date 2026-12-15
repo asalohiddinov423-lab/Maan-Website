@@ -1,0 +1,1033 @@
+[
+ {
+  "src": "old-site/photo_2024-05-23_17-56-41.jpg",
+  "t": "letters",
+  "s": "bank",
+  "cap": "Turonbank"
+ },
+ {
+  "src": "old-site/Без-имени-1-2.jpg",
+  "t": "lit",
+  "s": "med",
+  "cap": "Yangi Hayot klinikasi",
+  "focus": [
+   0.5,
+   0.0
+  ]
+ },
+ {
+  "src": "old-site/photo_2025-08-21_22-07-13-2.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": "Bubble Tea"
+ },
+ {
+  "src": "old-site/photo_2023-10-30_18-35-40.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "BTS"
+ },
+ {
+  "src": "old-site/photo_2025-11-04_20-37-56.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "Turonbank 36 yil"
+ },
+ {
+  "src": "old-site/photo_2023-11-20_19-06-20.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "Yoshlar ittifoqi"
+ },
+ {
+  "src": "old-site/photo_2023-03-10_18-53-11.jpg",
+  "t": "letters",
+  "s": "edu",
+  "cap": "Toshkent davlat yuridik universiteti"
+ },
+ {
+  "src": "old-site/photo_2024-04-15_13-21-15.jpg",
+  "t": "lit",
+  "s": "med",
+  "cap": "EMU klinikasi"
+ },
+ {
+  "src": "old-site/photo_2025-08-21_22-07-13.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": "Try to the world"
+ },
+ {
+  "src": "old-site/1Монтажная-область-19.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "NMZ Group"
+ },
+ {
+  "src": "old-site/0000.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "Turonbank"
+ },
+ {
+  "src": "old-site/photo_2023-11-03_14-35-59.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "O‘zaeronavigatsiya"
+ },
+ {
+  "src": "old-site/photo_2023-07-11_20-22-05.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "Sadaf"
+ },
+ {
+  "src": "old-site/photo_2025-08-15_16-55-30.jpg",
+  "t": "lit",
+  "s": "med",
+  "cap": "Pharm Dorixona"
+ },
+ {
+  "src": "old-site/photo_2025-11-29_20-17-51.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": ""
+ },
+ {
+  "src": "old-site/Без-имени-14.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "Biznes kouching"
+ },
+ {
+  "src": "old-site/photo_2025-05-31_02-36-17.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "SQB Family day"
+ },
+ {
+  "src": "old-site/photo_2024-09-20_15-05-08.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "Mahalla kutubxonasi"
+ },
+ {
+  "src": "old-site/photo_2025-10-21_11-45-50.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "Relasso"
+ },
+ {
+  "src": "photo_2026-06-15_11-51-54.jpg",
+  "t": "lit",
+  "s": "med",
+  "cap": "Derma Center"
+ },
+ {
+  "src": "old-site/photo_2026-01-14_12-43-25.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": "Plov City"
+ },
+ {
+  "src": "old-site/photo_2025-11-07_16-45-33.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "AllSolar"
+ },
+ {
+  "src": "old-site/photo_2025-07-18_19-47-35.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "Turonbank Zakovat"
+ },
+ {
+  "src": "old-site/photo_2024-12-05_18-21-56.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "Davlat ramzlari xonasi"
+ },
+ {
+  "src": "old-site/ishlarimizМонтажная-область-9.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "DiLux Shop",
+  "focus": [
+   0.5,
+   0.2
+  ]
+ },
+ {
+  "src": "old-site/photo_2021-09-06_18-54-35.jpg",
+  "t": "lit",
+  "s": "edu",
+  "cap": "Buxgalter o‘quv kurslari"
+ },
+ {
+  "src": "photo_2026-03-06_17-41-17.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": "Papa Johns"
+ },
+ {
+  "src": "old-site/photo_2025-12-23_15-33-27.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "AllSolar"
+ },
+ {
+  "src": "old-site/photo_2025-11-17_01-23-05.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "MKBank"
+ },
+ {
+  "src": "old-site/photo_2025-09-28_19-14-14.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "Prokuratura"
+ },
+ {
+  "src": "old-site/photo_2025-09-16_21-49-26.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "Grandiose Jewelery"
+ },
+ {
+  "src": "old-site/photo_2025-07-14_16-24-30.jpg",
+  "t": "lit",
+  "s": "edu",
+  "cap": "Nordic International University"
+ },
+ {
+  "src": "photo_2025-12-05_16-58-55.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": "Uzbekcha restaurant"
+ },
+ {
+  "src": "old-site/photo_2025-04-29_17-54-05.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "Uzbekistan Airways"
+ },
+ {
+  "src": "old-site/photo_2025-11-19_12-30-51.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "Turonbank · Shaxmat kubogi"
+ },
+ {
+  "src": "photo_2025-10-29_13-04-13.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "Mahalla stelasi",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ {
+  "src": "old-site/photo_2024-06-01_11-39-31.jpg",
+  "t": "letters",
+  "s": "edu",
+  "cap": "Oriental universiteti"
+ },
+ {
+  "src": "photo_2026-06-19_19-44-08.jpg",
+  "t": "lit",
+  "s": "edu",
+  "cap": "Odil School"
+ },
+ {
+  "src": "old-site/photo_2026-01-17_15-08-23.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Hand Phone"
+ },
+ {
+  "src": "photo_2025-08-19_18-16-45.jpg",
+  "t": "print",
+  "s": "biz",
+  "cap": "TMK"
+ },
+ {
+  "src": "old-site/photo_2024-10-17_21-14-48.jpg",
+  "t": "events",
+  "s": "edu",
+  "cap": "Eng yaxshi o‘qituvchi tanlovi"
+ },
+ {
+  "src": "old-site/photo_2025-08-14_06-30-45.jpg",
+  "t": "interior",
+  "s": "edu",
+  "cap": "Nordic University"
+ },
+ {
+  "src": "old-site/photo_2023-12-16_10-06-13.jpg",
+  "t": "letters",
+  "s": "auto",
+  "cap": "Jetour"
+ },
+ {
+  "src": "old-site/photo_2024-08-19_16-58-46.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Goooood Chicken"
+ },
+ {
+  "src": "old-site/6-1.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Lianali",
+  "fit": "contain"
+ },
+ {
+  "src": "old-site/photo_2021-08-07_19-21-03.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Mountain Coffee"
+ },
+ {
+  "src": "old-site/photo_2025-05-29_21-57-23.jpg",
+  "t": "events",
+  "s": "edu",
+  "cap": "Study in Azerbaijan"
+ },
+ {
+  "src": "old-site/photo_2024-09-24_15-45-03.jpg",
+  "t": "interior",
+  "s": "edu",
+  "cap": "Toshkent davlat iqtisodiyot universiteti"
+ },
+ {
+  "src": "old-site/photo_2024-10-26_19-35-08.jpg",
+  "t": "letters",
+  "s": "auto",
+  "cap": "Dongfeng"
+ },
+ {
+  "src": "old-site/photo_2025-05-22_12-31-02.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Suqand"
+ },
+ {
+  "src": "old-site/photo_2025-05-30_17-47-25.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Amore Diamond"
+ },
+ {
+  "src": "old-site/photo_2025-09-25_18-37-58.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Turon"
+ },
+ {
+  "src": "photo_2026-07-05_10-56-51.jpg",
+  "t": "events",
+  "s": "edu",
+  "cap": "ICHO 2026"
+ },
+ {
+  "src": "old-site/photo_2025-07-07_14-12-30.jpg",
+  "t": "interior",
+  "s": "edu",
+  "cap": "Universitet stendlari"
+ },
+ {
+  "src": "old-site/photo_2024-11-04_21-40-53.jpg",
+  "t": "letters",
+  "s": "food",
+  "cap": "DaoTea"
+ },
+ {
+  "src": "old-site/photo_2025-12-15_14-16-39.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Sushi Mei"
+ },
+ {
+  "src": "photo_2026-04-02_18-07-00.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Clouds",
+  "focus": [
+   0.5,
+   0.12
+  ]
+ },
+ {
+  "src": "photo_2026-08-03_19-28-50.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Safia · Qanotchalar"
+ },
+ {
+  "src": "photo_2026-07-07_20-41-32.jpg",
+  "t": "events",
+  "s": "edu",
+  "cap": "ICHO 2026"
+ },
+ {
+  "src": "old-site/photo_2025-12-27_16-31-15.jpg",
+  "t": "interior",
+  "s": "edu",
+  "cap": "Yuridik klinika"
+ },
+ {
+  "src": "old-site/photo_2024-11-28_19-23-40.jpg",
+  "t": "letters",
+  "s": "biz",
+  "cap": "Beeline"
+ },
+ {
+  "src": "photo_2026-06-28_00-01-17.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Milly"
+ },
+ {
+  "src": "photo_2025-12-09_17-15-27.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Shams Electronics",
+  "focus": [
+   0.5,
+   0.2
+  ]
+ },
+ {
+  "src": "photo_2026-08-03_23-30-41 (2).jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Pepperoni"
+ },
+ {
+  "src": "photo_2026-07-14_21-01-14.jpg",
+  "t": "events",
+  "s": "edu",
+  "cap": "ICHO 2026"
+ },
+ {
+  "src": "photo_2026-07-02_20-40-02 (2).jpg",
+  "t": "interior",
+  "s": "edu",
+  "cap": "ICHO 2026"
+ },
+ {
+  "src": "old-site/photo_2025-12-16_17-13-45.jpg",
+  "t": "letters",
+  "s": "med",
+  "cap": "Marina Eko Koreya klinikasi"
+ },
+ {
+  "src": "old-site/photo_2023-10-15_04-02-28.jpg",
+  "t": "lit",
+  "s": "shop",
+  "cap": "Elmakon"
+ },
+ {
+  "src": "old-site/photo_2025-08-03_02-44-32.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Megaton"
+ },
+ {
+  "src": "photo_2026-09-02_15-37-35.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Safia"
+ },
+ {
+  "src": "photo_2026-07-07_20-41-32 (2).jpg",
+  "t": "events",
+  "s": "edu",
+  "cap": "ICHO 2026"
+ },
+ {
+  "src": "photo_2026-02-27_14-36-01.jpg",
+  "t": "interior",
+  "s": "med",
+  "cap": "Stomatolog xonasi"
+ },
+ {
+  "src": "old-site/photo_2026-01-07_14-13-43.jpg",
+  "t": "letters",
+  "s": "med",
+  "cap": "Jonim Bolam klinikasi",
+  "fit": "contain"
+ },
+ {
+  "src": "old-site/Без-имени-17.jpg",
+  "t": "lit",
+  "s": "shop",
+  "cap": "Case Phone"
+ },
+ {
+  "src": "old-site/photo_2025-08-06_03-05-11-3.jpg",
+  "t": "neon",
+  "s": "auto",
+  "cap": "Dongfeng",
+  "fit": "contain"
+ },
+ {
+  "src": "photo_2026-08-17_12-46-44.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Safia"
+ },
+ {
+  "src": "old-site/Screenshot_1.png",
+  "t": "events",
+  "s": "med",
+  "cap": "O‘zbekiston Sog‘liqni saqlash vazirligi"
+ },
+ {
+  "src": "photo_2025-11-03_16-32-46.jpg",
+  "t": "interior",
+  "s": "med",
+  "cap": "Umid Hospital",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ {
+  "src": "old-site/ishlarimizМонтажная-область-10.jpg",
+  "t": "letters",
+  "s": "med",
+  "cap": "Miron Dental"
+ },
+ {
+  "src": "old-site/photo_2023-05-15_16-46-48.jpg",
+  "t": "lit",
+  "s": "auto",
+  "cap": "Bestune",
+  "fit": "contain"
+ },
+ {
+  "src": "old-site/photo_2025-08-06_03-05-11-4.jpg",
+  "t": "neon",
+  "s": "auto",
+  "cap": "Bestune"
+ },
+ {
+  "src": "old-site/12323.jpg",
+  "t": "print",
+  "s": "med",
+  "cap": "European Medical University"
+ },
+ {
+  "src": "old-site/photo_2025-05-08_13-19-17.jpg",
+  "t": "events",
+  "s": "med",
+  "cap": "Munosal"
+ },
+ {
+  "src": "photo_2026-08-01_16-10-19.jpg",
+  "t": "interior",
+  "s": "med",
+  "cap": "Avitsenna"
+ },
+ {
+  "src": "old-site/photo_2024-05-10_12-21-58.jpg",
+  "t": "letters",
+  "s": "bank",
+  "cap": "Infin Bank"
+ },
+ {
+  "src": "old-site/photo_2024-10-23_20-06-44.jpg",
+  "t": "lit",
+  "s": "auto",
+  "cap": "Tianyuan Auto"
+ },
+ {
+  "src": "photo_2025-11-18_20-01-56.jpg",
+  "t": "neon",
+  "s": "bank",
+  "cap": "Turonbank"
+ },
+ {
+  "src": "old-site/photo_2024-08-02_17-52-28.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Devor grafikasi"
+ },
+ {
+  "src": "old-site/Без-имени-2-2.jpg",
+  "t": "events",
+  "s": "biz",
+  "cap": "Central & South Asia 2021"
+ },
+ {
+  "src": "photo_2026-08-01_16-10-20.jpg",
+  "t": "interior",
+  "s": "med",
+  "cap": "Avitsenna"
+ },
+ {
+  "src": "old-site/photo_2025-07-31_13-10-47.jpg",
+  "t": "letters",
+  "s": "biz",
+  "cap": "Uzbekistan Airways"
+ },
+ {
+  "src": "old-site/photo_2025-06-19_12-33-33.jpg",
+  "t": "lit",
+  "s": "auto",
+  "cap": "SEG Tasco"
+ },
+ {
+  "src": "photo_2026-02-23_19-32-38.jpg",
+  "t": "neon",
+  "s": "med",
+  "cap": "Jonim Bolam",
+  "fit": "contain"
+ },
+ {
+  "src": "old-site/photo_2025-08-13_18-31-50.jpg",
+  "t": "print",
+  "s": "bank",
+  "cap": "Uzinkass"
+ },
+ {
+  "src": "old-site/Screenshot_1f.png",
+  "t": "events",
+  "s": "biz",
+  "cap": "Ucell"
+ },
+ {
+  "src": "old-site/6_bitmap.jpg",
+  "t": "interior",
+  "s": "shop",
+  "cap": "Nestle · KitKat"
+ },
+ {
+  "src": "old-site/photo_2025-09-17_17-49-52.jpg",
+  "t": "letters",
+  "s": "biz",
+  "cap": "General Construction"
+ },
+ {
+  "src": "photo_2026-08-15_19-57-22.jpg",
+  "t": "lit",
+  "s": "bank",
+  "cap": "SQB bankomat",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ {
+  "src": "photo_2026-07-09_21-51-52.jpg",
+  "t": "neon",
+  "s": "med",
+  "cap": "Vitaflow",
+  "focus": [
+   0.5,
+   0.78
+  ]
+ },
+ {
+  "src": "photo_2026-07-28_17-25-50.jpg",
+  "t": "print",
+  "s": "bank",
+  "cap": "SQB"
+ },
+ {
+  "src": "old-site/photo_2025-04-27_13-16-18.jpg",
+  "t": "events",
+  "s": "biz",
+  "cap": ".UZ 30 yil"
+ },
+ {
+  "src": "old-site/photo_2024-10-19_16-46-07.jpg",
+  "t": "interior",
+  "s": "auto",
+  "cap": "Dongfeng"
+ },
+ {
+  "src": "photo_2025-09-10_11-29-55.jpg",
+  "t": "letters",
+  "s": "edu",
+  "cap": "Qorako‘l Ziyo"
+ },
+ {
+  "src": "old-site/photo_2024-01-25_13-36-36.jpg",
+  "t": "lit",
+  "s": "bank",
+  "cap": "Biznesni Rivojlantirish Banki"
+ },
+ {
+  "src": "photo_2026-06-07_00-05-08.jpg",
+  "t": "neon",
+  "s": "edu",
+  "cap": "Bog‘cha"
+ },
+ {
+  "src": "photo_2026-07-26_17-06-58.jpg",
+  "t": "print",
+  "s": "bank",
+  "cap": "SQB"
+ },
+ {
+  "src": "photo_2026-07-23_11-44-44.jpg",
+  "t": "events",
+  "s": "biz",
+  "cap": "Uzbekistan Airways"
+ },
+ {
+  "src": "old-site/photo_2025-05-20_15-43-19.jpg",
+  "t": "interior",
+  "s": "bank",
+  "cap": "Turonbank"
+ },
+ {
+  "src": "photo_2026-06-08_14-19-13.jpg",
+  "t": "letters",
+  "s": "med",
+  "cap": "Dr. Nodira"
+ },
+ {
+  "src": "old-site/ishlarimizМонтажная-область-15.jpg",
+  "t": "lit",
+  "s": "gov",
+  "cap": "Davlat xizmatlari markazi"
+ },
+ {
+  "src": "photo_2025-08-16_02-01-29.jpg",
+  "t": "neon",
+  "s": "biz",
+  "cap": "Billiard Club",
+  "fit": "contain"
+ },
+ {
+  "src": "photo_2025-09-15_18-27-01.jpg",
+  "t": "print",
+  "s": "auto",
+  "cap": "Eiffel Moto"
+ },
+ {
+  "src": "old-site/photo_2024-09-07_21-16-19.jpg",
+  "t": "events",
+  "s": "food",
+  "cap": "Chef Catering"
+ },
+ {
+  "src": "old-site/photo_2025-03-14_14-43-53.jpg",
+  "t": "interior",
+  "s": "biz",
+  "cap": "Ucell"
+ },
+ {
+  "src": "photo_2026-03-28_13-16-36.jpg",
+  "t": "letters",
+  "s": "food",
+  "cap": "Yurt Lazzati",
+  "fit": "contain"
+ },
+ {
+  "src": "old-site/photo_2025-06-19_13-00-48.jpg",
+  "t": "lit",
+  "s": "biz",
+  "cap": "Turkish Airlines"
+ },
+ {
+  "src": "photo_2026-04-12_19-22-39.jpg",
+  "t": "neon",
+  "s": "",
+  "cap": "Ocean",
+  "fit": "contain"
+ },
+ {
+  "src": "photo_2025-12-01_13-38-59.jpg",
+  "t": "print",
+  "s": "gov",
+  "cap": "Konstitutsiya kuni"
+ },
+ {
+  "src": "old-site/photo_2024-10-24_23-22-23.jpg",
+  "t": "events",
+  "s": "gov",
+  "cap": "Buxoroi sharif"
+ },
+ {
+  "src": "photo_2025-09-12_16-38-56.jpg",
+  "t": "interior",
+  "s": "biz",
+  "cap": "Bino komendanti"
+ },
+ {
+  "src": "old-site/photo_2025-09-05_17-35-24.jpg",
+  "t": "letters",
+  "s": "biz",
+  "cap": "Alfa Premium"
+ },
+ {
+  "src": "old-site/photo_2024-06-05_20-04-16.jpg",
+  "t": "lit",
+  "s": "biz",
+  "cap": "WDF City"
+ },
+ {
+  "src": "photo_2026-03-17_19-13-19.jpg",
+  "t": "neon",
+  "s": "shop",
+  "cap": "Mi store",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ {
+  "src": "photo_2025-11-11_14-42-29.jpg",
+  "t": "print",
+  "s": "shop",
+  "cap": "Tesco Mobile Accessories"
+ },
+ {
+  "src": "photo_2026-08-29_03-03-06.jpg",
+  "t": "events",
+  "s": "gov",
+  "cap": "Yosh yo‘l harakati inspektorlari"
+ },
+ {
+  "src": "photo_2026-08-19_15-58-05.jpg",
+  "t": "interior",
+  "s": "gov",
+  "cap": "Davlat gerbi"
+ },
+ {
+  "src": "photo_2025-10-28_13-58-02.jpg",
+  "t": "letters",
+  "s": "auto",
+  "cap": "Actual Detailing"
+ },
+ {
+  "src": "photo_2026-05-26_18-34-15.jpg",
+  "t": "lit",
+  "s": "auto",
+  "cap": "Avtomaktab"
+ },
+ {
+  "src": "photo_2026-05-08_15-24-31.jpg",
+  "t": "neon",
+  "s": "food",
+  "cap": "Oqtepa Lavash",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ {
+  "src": "photo_2026-09-07_16-11-42.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Safia · avto brending"
+ },
+ {
+  "src": "photo_2025-09-11_21-13-08.jpg",
+  "t": "events",
+  "s": "med",
+  "cap": "Salomatlik yo‘lagi"
+ },
+ {
+  "src": "old-site/photo_2025-04-27_07-11-37.jpg",
+  "t": "interior",
+  "s": "biz",
+  "cap": "Goldcash.uz"
+ },
+ {
+  "src": "photo_2026-08-29_19-22-38.jpg",
+  "t": "letters",
+  "s": "med",
+  "cap": "Colla Gen"
+ },
+ {
+  "src": "old-site/ishlarimizМонтажная-область-2-1.jpg",
+  "t": "lit",
+  "s": "gov",
+  "cap": "Yo‘naltiruvchi ustun",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ {
+  "src": "old-site/photo_2025-06-10_15-13-14.jpg",
+  "t": "neon",
+  "s": "biz",
+  "cap": "Buran Consulting"
+ },
+ {
+  "src": "photo_2026-08-03_19-29-06.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Cheese Boom"
+ },
+ {
+  "src": "photo_2026-06-21_14-41-28.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "SQB"
+ },
+ {
+  "src": "photo_2026-05-26_14-51-36.jpg",
+  "t": "interior",
+  "s": "biz",
+  "cap": "Mountain",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ {
+  "src": "photo_2026-07-23_18-31-40.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "Rezomax"
+ },
+ {
+  "src": "old-site/photo_2021-09-27_17-11-15.jpg",
+  "t": "lit",
+  "s": "edu",
+  "cap": "62-sonli maktabgacha ta’lim"
+ },
+ {
+  "src": "photo_2026-08-03_23-30-41.jpg",
+  "t": "print",
+  "s": "food",
+  "cap": "Bepul yetkazib berish"
+ },
+ {
+  "src": "photo_2025-11-17_01-22-59.jpg",
+  "t": "events",
+  "s": "bank",
+  "cap": "MKBank · 15 yil",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "src": "old-site/photo_2025-09-07_18-13-42.jpg",
+  "t": "interior",
+  "s": "edu",
+  "cap": "Tarixiy devor grafikasi"
+ },
+ {
+  "src": "old-site/photo_2025-07-23_19-04-10.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "Sofi Style",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ {
+  "src": "photo_2026-03-26_22-24-21.jpg",
+  "t": "lit",
+  "s": "med",
+  "cap": "Lor Ismailov"
+ },
+ {
+  "src": "photo_2025-08-28_12-40-19.jpg",
+  "t": "print",
+  "s": "bank",
+  "cap": "SQB",
+  "focus": [
+   0.5,
+   0.35
+  ]
+ },
+ {
+  "src": "old-site/photo_2025-04-14_17-57-35.jpg",
+  "t": "letters",
+  "s": "shop",
+  "cap": "Premium Posuda"
+ },
+ {
+  "src": "photo_2025-10-04_20-50-22.jpg",
+  "t": "lit",
+  "s": "shop",
+  "cap": "Ziyoda Brand"
+ },
+ {
+  "src": "photo_2025-10-22_17-59-39.jpg",
+  "t": "letters",
+  "s": "bank",
+  "cap": "Xalq Banki"
+ },
+ {
+  "src": "photo_2025-12-01_20-37-55.jpg",
+  "t": "lit",
+  "s": "shop",
+  "cap": "Zmart"
+ },
+ {
+  "src": "old-site/photo_2024-10-31_15-53-44.jpg",
+  "t": "letters",
+  "s": "biz",
+  "cap": "BM Group"
+ },
+ {
+  "src": "photo_2026-01-20_17-28-07.jpg",
+  "t": "lit",
+  "s": "shop",
+  "cap": "Darxon market"
+ },
+ {
+  "src": "old-site/photo_2024-05-28_12-39-27.jpg",
+  "t": "letters",
+  "s": "biz",
+  "cap": "Marmaris Tour"
+ },
+ {
+  "src": "photo_2026-07-02_22-12-38.jpg",
+  "t": "lit",
+  "s": "shop",
+  "cap": "Tesco Mobile",
+  "focus": [
+   0.5,
+   0.42
+  ]
+ },
+ {
+  "src": "photo_2026-06-28_00-01-18 (2).jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Osh Somsa Shashlik",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ {
+  "src": "photo_2026-07-16_02-12-14.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Safia 24/7"
+ },
+ {
+  "src": "photo_2025-10-20_18-19-25.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Iris"
+ },
+ {
+  "src": "photo_2026-05-05_21-31-52.jpg",
+  "t": "lit",
+  "s": "food",
+  "cap": "Nafisa Sladosti",
+  "fit": "contain"
+ },
+ {
+  "src": "photo_2025-08-30_22-16-58.jpg",
+  "t": "lit",
+  "s": "biz",
+  "cap": "Opal Group"
+ }
+]
